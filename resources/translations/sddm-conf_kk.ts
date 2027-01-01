@@ -6,22 +6,22 @@
     <message>
         <location filename="../../src/maindialog.ui" line="40"/>
         <source>Autologin</source>
-        <translation>Автокіру</translation>
+        <translation>Автоматты кіру</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="61"/>
         <source>Username for autologin session</source>
-        <translation>Автокіру сессиясы үшін пайдаланушы аты</translation>
+        <translation>Автоматты кіретін сеанстың пайдаланушы аты</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="71"/>
         <source>Whether sddm should automatically log back into sessions when they exit</source>
-        <translation>Сессия аяқталғанда sddm оған автоматты түрде қайта кіру керек пе</translation>
+        <translation>Сеанс аяқталғанда SDDM жүйеге автоматты түрде қайта кіре ме</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="84"/>
         <source>Name of session file for autologin session (if empty try last logged in)</source>
-        <translation>Автокіру сессиясы үшін сессия файлының аты (бос болса, соңғы кірген сессия қолданылады)</translation>
+        <translation>Автоматты кіретін сеанс файлының атауы (бос болса, соңғы сеанс қолданылады)</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="108"/>
@@ -37,13 +37,13 @@
         <location filename="../../src/maindialog.ui" line="142"/>
         <source>If property is set to none, numlock won&apos;t be changed
 NOTE: Currently ignored if autologin is enabled.</source>
-        <translation>Егер қасиет «none» мәніне орнатылса, NumLock өзгермейді
-ЕСКЕРТПЕ: Қазіргі уақытта автокіру іске қосылған болса, еленбейді.</translation>
+        <translation>Қасиет «none» мәніне орнатылса, Num Lock күйі өзгермейді
+ЕСКЕРТПЕ: Автоматты кіру қосулы болса, бұл баптау қазір еленбейді.</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="172"/>
         <source>Initial NumLock state. Can be on, off or none.</source>
-        <translation>NumLock-тың бастапқы күйі. «on», «off» немесе «none» болуы мүмкін.</translation>
+        <translation>Num Lock пернесінің бастапқы күйі. «on», «off» немесе «none» болуы мүмкін.</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="179"/>
@@ -53,7 +53,7 @@ NOTE: Currently ignored if autologin is enabled.</source>
     <message>
         <location filename="../../src/maindialog.ui" line="186"/>
         <source>Halt command</source>
-        <translation>Тоқтату командасы</translation>
+        <translation>Сөндіру командасы</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="207"/>
@@ -75,7 +75,7 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.ui" line="265"/>
         <source>Current theme name</source>
-        <translation>Ағымдағы тема аты</translation>
+        <translation>Ағымдағы теманың атауы</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="272"/>
@@ -85,12 +85,12 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.ui" line="279"/>
         <source>Global directory for user avatars</source>
-        <translation>Пайдаланушы аватарларына арналған глобалды бума</translation>
+        <translation>Пайдаланушы аватарларына арналған ортақ бума</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="289"/>
         <source>Number of users to use as threshold</source>
-        <translation>Шекті мән ретінде қолданылатын пайдаланушылар саны</translation>
+        <translation>Аватарларды көрсетуге арналған пайдаланушылар санының шегі</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="302"/>
@@ -100,7 +100,7 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.ui" line="309"/>
         <source>Enable display of custom user avatars</source>
-        <translation>Пайдаланушының таңдаулы аватарларын көрсетуді іске қосу</translation>
+        <translation>Пайдаланушылардың өз аватарларын көрсетуді іске қосу</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="316"/>
@@ -115,37 +115,37 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.ui" line="345"/>
         <source>Default $PATH for logged in users</source>
-        <translation>Жүйеге кірген пайдаланушылар үшін бастапқы $PATH</translation>
+        <translation>Жүйеге кірген пайдаланушыларға арналған әдепкі $PATH</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="355"/>
         <source>Comma-separated list of shells</source>
-        <translation>Үтірмен ажыратылған қоршамдар тізімі</translation>
+        <translation>Үтірмен ажыратылған командалық қоршамдар тізімі</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="365"/>
         <source>Comma-separated list of users that should not be listed</source>
-        <translation>Тізімде көрсетілмеуі тиіс пайдаланушылардың үтірмен ажыратылған тізімі</translation>
+        <translation>Көрсетілмейтін пайдаланушылардың үтірмен ажыратылған тізімі</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="375"/>
         <source>Minimum user id for displayed users</source>
-        <translation>Көрсетілетін пайдаланушылардың минималды ID-і</translation>
+        <translation>Көрсетілетін пайдаланушылардың ең кіші ID мәні</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="392"/>
         <source>Maximum user id for displayed users</source>
-        <translation>Көрсетілетін пайдаланушылардың максималды ID-і</translation>
+        <translation>Көрсетілетін пайдаланушылардың ең үлкен ID мәні</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="409"/>
         <source>Remember the session of the last successfully logged in user</source>
-        <translation>Соңғы сәтті кірген пайдаланушының сессиясын есте сақтау</translation>
+        <translation>Жүйеге соңғы сәтті кірген пайдаланушының сеансын есте сақтау</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="416"/>
         <source>Remember the last successfully logged in user</source>
-        <translation>Соңғы сәтті кірген пайдаланушыны есте сақтау</translation>
+        <translation>Жүйеге соңғы сәтті кірген пайдаланушыны есте сақтау</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="424"/>
@@ -156,24 +156,24 @@ unless explicitly enabled with EnableAvatars</source>
         <location filename="../../src/maindialog.ui" line="445"/>
         <location filename="../../src/maindialog.ui" line="565"/>
         <source>Enable Qt&apos;s automatic high-DPI scaling</source>
-        <translation>Qt-тың автоматты жоғары DPI масштабтауын іске қосу</translation>
+        <translation>Жоғары DPI үшін Qt автоматты масштабтауын іске қосу</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="452"/>
         <location filename="../../src/maindialog.ui" line="676"/>
         <source>Path to a script to execute when starting the desktop session</source>
-        <translation>Жұмыс үстелі сессиясын бастау кезінде орындалатын скрипт жолы</translation>
+        <translation>Жұмыс үстелі сеансы басталғанда орындалатын скрипт жолы</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="470"/>
         <location filename="../../src/maindialog.ui" line="740"/>
         <source>Path to the user session log file</source>
-        <translation>Пайдаланушы сессиясы журналы файлының жолы</translation>
+        <translation>Пайдаланушы сеансының журнал файлына жол</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="488"/>
         <source>Directory containing available Wayland sessions</source>
-        <translation>Қолжетімді Wayland сессиялары бар бума</translation>
+        <translation>Қолжетімді Wayland сеанстары орналасқан бума</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="520"/>
@@ -188,17 +188,17 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.ui" line="669"/>
         <source>Path to X server binary</source>
-        <translation>X-сервердің бинарлы файлының жолы</translation>
+        <translation>X серверінің орындалатын файлына жол</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="683"/>
         <source>Arguments passed to the X server invocation</source>
-        <translation>X-серверді іске қосқанда берілетін аргументтер</translation>
+        <translation>X сервері іске қосылғанда берілетін аргументтер</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="690"/>
         <source>Directory containing available X sessions</source>
-        <translation>Қолжетімді X сессиялары бар бума</translation>
+        <translation>Қолжетімді X сеанстары орналасқан бума</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="697"/>
@@ -213,12 +213,12 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.ui" line="714"/>
         <source>Path to xauth binary</source>
-        <translation>xauth бинарлы файлының жолы</translation>
+        <translation>xauth орындалатын файлына жол</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="721"/>
         <source>Path to Xephyr binary</source>
-        <translation>Xephyr бинарлы файлының жолы</translation>
+        <translation>Xephyr орындалатын файлына жол</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="747"/>
@@ -233,12 +233,12 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="31"/>
         <source>SDDM Configuration Editor</source>
-        <translation>SDDM конфигурация редакторы</translation>
+        <translation>SDDM баптаулар редакторы</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.ui" line="778"/>
         <source>About</source>
-        <translation>Осы туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../../src/maindialog.cpp" line="89"/>
@@ -253,7 +253,7 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/maindialog.cpp" line="74"/>
         <source>Close %1 preview</source>
-        <translation>%1 алдын ала қарауын жабу</translation>
+        <translation>«%1» алдын ала қарау терезесін жабу</translation>
     </message>
 </context>
 <context>
@@ -296,7 +296,7 @@ unless explicitly enabled with EnableAvatars</source>
     <message>
         <location filename="../../src/dialogabout.cpp" line="60"/>
         <source>About</source>
-        <translation>Осы туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
 </context>
 </TS>
